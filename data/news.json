@@ -1,6 +1,15 @@
 [
   {
     "source": "오토헤럴드",
+    "title": "현대차그룹 캘리포니아 주행시험장 \"시속 100km→하루 24시간→40년 달렸다\"",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62322",
+    "pubDate": "2026-11-29T09:22:02.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62322_120578_205.jpg",
+    "summary": "현대자동차그룹 캘리포니아 주행시험장(California Proving Ground)의 누적 테스트 거리가 약 3540만km를 넘어섰다. (현대자동차) [오토헤럴드 김흥식 기자] 현…",
+    "fetchedAt": "2026-11-29T05:53:19.248Z"
+  },
+  {
+    "source": "오토헤럴드",
     "title": "[광저우 모터쇼] \"수성에서 얻은 소형 전기 SUV\" 현대차, 머큐리 콘셉트 공개",
     "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62317",
     "pubDate": "2026-11-27T11:34:24.000Z",
@@ -763,32 +772,5 @@
     "image": "https://cdn.autoherald.co.kr/news/photo/202610/62049_119834_822.jpg",
     "summary": "기아 양재 사옥 (오토헤럴드 DB) [오토헤럴드 김흥식 기자] 기아가 글로벌 경기 둔화와 지정학적 리스크 속에서도 하이브리드(HEV)와 전기차(EV) 등 전동화 라인업의 선전과 평…",
     "fetchedAt": "2026-10-30T12:14:23.461Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "9조 원 새만금 AI 밸리 속도, 현대차그룹 AI 데이터센터 2027년 착공",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62046",
-    "pubDate": "2026-10-30T11:40:46.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202610/62046_119828_3741.jpg",
-    "summary": "현대자동차그룹이 피지컬 AI 역량 고도화의 핵심인 AI 데이터센터 건립에 본격 착수하며 약 9조 원 규모 새만금 AI 밸리 투자의 속도를 높인다(현대차그룹) [오토헤럴드 김훈기 기…",
-    "fetchedAt": "2026-10-30T04:37:54.018Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차그룹, “월패드 호출 3분 만에 출차”... 일상 파고든 ‘아파트 주차로봇’",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62043",
-    "pubDate": "2026-10-30T09:23:55.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202610/62043_119813_1651.jpg",
-    "summary": "지난 29일 경기도 시흥시 힐스테이트 더웨이브시티 현장에서 열린 '국토교통부 공동주택 주차로봇 실증사업 시연회'에서 주요 참석자들이 기념 촬영을 하고 있다. (현대차그룹) [오토헤…",
-    "fetchedAt": "2026-10-30T04:37:54.018Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차, 美 앨라배마 공장 6000억 추가 투자... 신형 투싼 생산 라인 구축",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62037",
-    "pubDate": "2026-10-30T08:01:26.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202610/62037_119795_5910.jpg",
-    "summary": "현대차가 앨라배마주 몽고메리 생산 공장(HMMA)에 신형 투싼과 EREV 파워트레인 현지 생산을 구축하기 위한 추가 투자 계획을 발표했다. (현대자동차) [오토헤럴드 김흥식 기자]…",
-    "fetchedAt": "2026-10-30T04:37:54.018Z"
   }
 ]
