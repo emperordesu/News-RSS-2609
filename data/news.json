@@ -1,6 +1,24 @@
 [
   {
     "source": "오토헤럴드",
+    "title": "\"카니발부터 투싼·스포티지까지\" 현대차그룹 주요 5개 차종서 유사 결함 잇따라",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62338",
+    "pubDate": "2026-11-30T15:32:44.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62338_120628_2845.jpeg",
+    "summary": "30일 국토교통부 자동차리콜센터에 따르면 현대차와 기아는 각각 투싼(NX4)과 스포티지(NQ5) 일부 차량에서 저압연료라인 어셈블리 설계 불량이 확인됨에 따라 이날부터 자발적 시정…",
+    "fetchedAt": "2026-11-30T20:52:14.311Z"
+  },
+  {
+    "source": "Motor1",
+    "title": "Kia EV3: Motor1's Best Value Of 2026",
+    "link": "https://www.motor1.com/news/817085/motor1-best-value-2026-kia-ev3/",
+    "pubDate": "2026-11-30T17:00:00.000Z",
+    "image": "https://cdn.motor1.com/images/mgl/zx0R0q/s3/kia-ev3-motor1-s-best-value-2026.jpg",
+    "summary": "With a starting price under $32,000 and excellent standard features, the EV3 proves affordability do…",
+    "fetchedAt": "2026-11-30T20:52:14.311Z"
+  },
+  {
+    "source": "오토헤럴드",
     "title": "현대차·기아, 모베드 양산 1호 인도 \"첫 임무, 방사성 폐기물 시설 안전관리\"",
     "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62331",
     "pubDate": "2026-11-30T10:07:50.000Z",
@@ -772,14 +790,5 @@
     "image": "https://cdn.autoherald.co.kr/news/photo/202611/62054_119838_1316.png",
     "summary": "(기아 제공) [오토헤럴드 김흥식 기자] 기아의 간판 중형 SUV 쏘렌토를 이달 구매하면 최대 550만 원에 달하는 파격적인 할인 혜택을 받는다. 기아는 국내 최대 쇼핑 축제인 ‘…",
     "fetchedAt": "2026-11-01T00:43:32.633Z"
-  },
-  {
-    "source": "Auto Car (UK)",
-    "title": "A game-changing EV for sub-£20k? How to bag a Hyundai Ioniq 5",
-    "link": "https://www.autocar.co.uk/car-news/used-cars-used-car-buying-guides/game-changing-ev-sub-%C2%A320k-how-bag-hyundai-ioniq-5",
-    "pubDate": "2026-10-31T11:00:00.000Z",
-    "image": "https://images.cdn.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/hyundai-ioniq-5-n-line-04993.jpg?itok=v84ji-QJ",
-    "summary": "Hyundai's Ioniq 5 makes a smart daily EV and, in performance N guise, is a smile fest When it arrive…",
-    "fetchedAt": "2026-10-31T11:45:51.574Z"
   }
 ]
