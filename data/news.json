@@ -1,6 +1,33 @@
 [
   {
     "source": "오토헤럴드",
+    "title": "'기아 성장에도 현대차 부진에 발목' 국산차 5개사 11월 판매 1.0% 감소",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62362",
+    "pubDate": "2026-12-01T17:00:39.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202612/62362_120672_5632.jpg",
+    "summary": "국내 완성차 5개사의 지난달 글로벌 판매가 내수 시장 위축과 현대자동차의 국내외 판매 감소 영향으로 다시 후퇴했다.(현대차) [오토헤럴드 김훈기 기자] 국내 완성차 5개사의 지난달…",
+    "fetchedAt": "2026-12-01T10:25:34.278Z"
+  },
+  {
+    "source": "오토헤럴드",
+    "title": "\"경쟁사보다 5년 빨랐다\" 기아, 멕시코서 최단기간 누적 판매 100만 대 돌파",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62346",
+    "pubDate": "2026-12-01T09:19:53.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202612/62346_120640_1730.jpg",
+    "summary": "기아가 멕시코 시장 진출 11년 4개월 만에 현지 누적 판매 100만 대를 돌파했다.(기아) [오토헤럴드 김훈기 기자] 기아가 멕시코 시장 진출 11년 4개월 만에 현지 누적 판매…",
+    "fetchedAt": "2026-12-01T10:25:34.278Z"
+  },
+  {
+    "source": "오토헤럴드",
+    "title": "27인치 화면에 플레오스 적용, 기아 EV5 부분변경 GT라인 국내서 첫 포착",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62342",
+    "pubDate": "2026-12-01T08:54:38.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202612/62342_120638_5517.jpeg",
+    "summary": "기아가 'EV5'의 부분변경 모델 출시를 준비 중인 가운데 최근 국내 도로에서 위장막을 제거한 GT라인 프로토타입이 포착됐다.(기아) [오토헤럴드 김훈기 기자] 기아가 준중형 전기…",
+    "fetchedAt": "2026-12-01T10:25:34.278Z"
+  },
+  {
+    "source": "오토헤럴드",
     "title": "\"카니발부터 투싼·스포티지까지\" 현대차그룹 주요 5개 차종서 유사 결함 잇따라",
     "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62338",
     "pubDate": "2026-11-30T15:32:44.000Z",
@@ -772,23 +799,5 @@
     "image": "https://cdn.autoherald.co.kr/news/photo/202611/62062_119857_621.png",
     "summary": "현대차그룹과 폭스바겐그룹의 2026년 1월~9월 실적 비교표. 폭스바겐그룹이 영업이익에는포르쉐 영업권 손상과 중국 자산 손상 등 대규모 일회성 비용을 감안한 기저 수치가 포함되지…",
     "fetchedAt": "2026-11-02T08:55:57.181Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "싼타페·팰리세이드 60개월 ‘무이자' 카드 꺼내든 현대차 \"민심 잡기 총력\"",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62055",
-    "pubDate": "2026-11-01T09:23:35.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62055_119839_2310.jpg",
-    "summary": "(현대자동차 제공) [오토헤럴드 김흥식 기자] 현대자동차 간판 SUV 싼타페와 팰리세이드를 이달 구매하면 최대 60개월 무이자 할부 혜택을 받는다. 이자 비용만 최대 740만 원을…",
-    "fetchedAt": "2026-11-01T00:43:32.633Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "쏘렌토 사면 최대 550만원 혜택... 기아, 16개 차종 1만대 '기특한 페스타’",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62054",
-    "pubDate": "2026-11-01T09:15:04.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62054_119838_1316.png",
-    "summary": "(기아 제공) [오토헤럴드 김흥식 기자] 기아의 간판 중형 SUV 쏘렌토를 이달 구매하면 최대 550만 원에 달하는 파격적인 할인 혜택을 받는다. 기아는 국내 최대 쇼핑 축제인 ‘…",
-    "fetchedAt": "2026-11-01T00:43:32.633Z"
   }
 ]
