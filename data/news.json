@@ -1,6 +1,60 @@
 [
   {
     "source": "오토헤럴드",
+    "title": "[모빌리티 인사이트] '파격에서 정제로' 현대차 싼타페 디자인 3년 만의 변화",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62451",
+    "pubDate": "2026-12-09T13:05:00.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202612/62451_120850_5325.jpg",
+    "summary": "9일 현대차가 공개한 '더 뉴 싼타페' 내·외장 디자인을 기존 모델과 비교하면 가장 눈에 띄는 부분은 역시 후면부다.(현대차) [오토헤럴드 김훈기 기자] 2023년 8월 출시 당시…",
+    "fetchedAt": "2026-12-09T17:40:06.966Z"
+  },
+  {
+    "source": "Auto Car (UK)",
+    "title": "Hyundai Santa Fe gets chunky new look in major update",
+    "link": "https://www.autocar.co.uk/car-news/new-cars/hyundai-santa-fe-gets-chunky-new-look-major-update",
+    "pubDate": "2026-12-09T11:10:02.000Z",
+    "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/santafefront.jpg?itok=C3n6Z4i_",
+    "summary": "SUV's mid-life facelift brings more conventional styling following \"risk\" taken on outgoing car Hyun…",
+    "fetchedAt": "2026-12-09T17:40:06.966Z"
+  },
+  {
+    "source": "Motor1",
+    "title": "Kia Will Give A 2027 Telluride And A $1,000 Gift To First Baby Named Miles",
+    "link": "https://www.motor1.com/news/818172/kia-telluride-hybrid-promo-miles/",
+    "pubDate": "2026-12-09T10:15:00.000Z",
+    "image": "https://cdn.motor1.com/images/mgl/koGpeR/s3/2027-kia-telluride-hybrid.jpg",
+    "summary": "The 2027 Kia Telluride Hybrid anchors a national giveaway for families whose newborn Miles arrives e…",
+    "fetchedAt": "2026-12-09T17:40:06.966Z"
+  },
+  {
+    "source": "Motor1",
+    "title": "Hyundai Nexo Sets Hydrogen Range Record By Driving 912 Miles On A Single Tank",
+    "link": "https://www.motor1.com/news/818147/hyundai-nexo-hydrogen-range-record/",
+    "pubDate": "2026-12-09T07:30:00.000Z",
+    "image": "https://cdn.motor1.com/images/mgl/P3VZwA/s3/hyundai-nexo-sets-hydrogen-range-record.jpg",
+    "summary": "The fuel-cell SUV covered an impressive 1,468 kilometers, more than twice the Nexo's certified drivi…",
+    "fetchedAt": "2026-12-09T17:40:06.966Z"
+  },
+  {
+    "source": "Motor1",
+    "title": "2028 Hyundai Santa Fe Revealed With Massive Design Changes",
+    "link": "https://www.motor1.com/news/818139/2028-hyundai-santa-fe-photos/",
+    "pubDate": "2026-12-09T06:33:28.000Z",
+    "image": "https://cdn.motor1.com/images/mgl/lE4Bxw/s3/2028-hyundai-santa-fe.jpg",
+    "summary": "The midsize SUV gets a dramatic facelift with huge modifications both inside and out.",
+    "fetchedAt": "2026-12-09T17:40:06.966Z"
+  },
+  {
+    "source": "Carscoops",
+    "title": "2028 Hyundai Santa Fe Ditches Its Weirdest Design Quirk And Adds More Tech",
+    "link": "https://www.carscoops.com/2340448/hyundai-santa-fe-facelift/",
+    "pubDate": "2026-12-09T05:22:35.000Z",
+    "image": "https://www.carscoops.com/img/gallery/2028-hyundai-santa-fe-ditches-its-weirdest-design-quirk-and-adds-more-tech/l-intro-1796793540.jpg",
+    "summary": "Hyundai has unveiled the facelifted Santa Fe with a redesigned exterior, an overhauled interior, and…",
+    "fetchedAt": "2026-12-09T17:40:06.966Z"
+  },
+  {
+    "source": "오토헤럴드",
     "title": "\"일본에서 토요타 기록 깼다\" 현대차 넥쏘, 한 번 충전으로 1468.950km",
     "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62456",
     "pubDate": "2026-12-09T11:45:42.000Z",
@@ -763,32 +817,5 @@
     "image": "https://cdn.autoherald.co.kr/news/photo/202611/62148_120096_249.jpg",
     "summary": "현대자동차그룹 주요 경영진들이 삼성이 9일 삼성전자 서천연수원에서 개최한 HMG Appreciation Day에 참석했다. (삼성전자) [오토헤럴드 정호인 기자] 대한민국 대표 산…",
     "fetchedAt": "2026-11-10T07:01:51.525Z"
-  },
-  {
-    "source": "Motor1",
-    "title": "Kia Gave Rafael Nadal A Full-Size EV4 GT Sculpted From Tennis Court Clay",
-    "link": "https://www.motor1.com/news/814791/kia-ev4-gt-clay-tribute/",
-    "pubDate": "2026-11-09T07:22:46.000Z",
-    "image": "https://cdn.motor1.com/images/mgl/OoZ8kX/s3/kia-ev4-gt-clay-tribute-to-rafael-nadal.jpg",
-    "summary": "A full-size Kia EV4 GT sculpture mixes court clay with modeling clay to mark Nadal's long-running pa…",
-    "fetchedAt": "2026-11-09T15:21:17.844Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "탄소 국경 넘을 비장의 무기... 현대차·기아, 협력사에 맞춤형 해법 전수",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62142",
-    "pubDate": "2026-11-09T10:52:21.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62142_120071_4640.jpg",
-    "summary": "협약식에 참석한 관계자들이 기념촬영을 하고 있다. (왼쪽부터) 협력회 문성준 회장, 현대자동차·기아 구매본부 윤준호 상무, 국가기술표준원 서영진 국장, K모빌리티 브릿지재단 안정구…",
-    "fetchedAt": "2026-11-09T04:53:34.049Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차그룹 HTWO 광저우, 에어리퀴드와 중국 수소 밸류체인 구축 본격화",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62140",
-    "pubDate": "2026-11-09T09:14:21.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62140_120064_857.jpg",
-    "summary": "(왼쪽부터) 현대차 중국권역상용수소담당 겸 HTWO 광저우 총경리 최두하 전무, HTWO 광저우 손흥기 부장, 에어리퀴드 차이나 클레멘트 릭스 부총감, 에어리퀴드 차이나 천싱 부총…",
-    "fetchedAt": "2026-11-09T04:53:34.049Z"
   }
 ]
