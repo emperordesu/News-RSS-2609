@@ -1,6 +1,24 @@
 [
   {
     "source": "오토헤럴드",
+    "title": "'PV5로 고령층 식품 구매 지원' 기아 송호성 사장, 대통령 표창 수상",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62473",
+    "pubDate": "2026-12-10T10:01:32.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202612/62473_120893_5943.jpeg",
+    "summary": "기아는 송호성 사장이 인구 감소 지역의 고령층 식품 접근성 개선과 지역 공동체 활성화에 기여한 공로로 '지역-기업 상생 협업' 대통령 표창을 수상했다고 10일 밝혔다.(기아) [오…",
+    "fetchedAt": "2026-12-10T07:22:19.920Z"
+  },
+  {
+    "source": "Auto Car (UK)",
+    "title": "Hyundai Ioniq 3 road test: electric hatch is new small EV class leader",
+    "link": "https://www.autocar.co.uk/car-review/hyundai/ioniq-3",
+    "pubDate": "2026-12-10T06:00:00.000Z",
+    "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/hyundai-ioniq-3-review-2026-001.jpg?itok=lFduusbR",
+    "summary": "Hyundai's entry-level electric hatchback arrives with head-turning style and a jaw-dropping price ta…",
+    "fetchedAt": "2026-12-10T07:22:19.920Z"
+  },
+  {
+    "source": "오토헤럴드",
     "title": "[모빌리티 인사이트] '파격에서 정제로' 현대차 싼타페 디자인 3년 만의 변화",
     "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62451",
     "pubDate": "2026-12-09T13:05:00.000Z",
@@ -799,23 +817,5 @@
     "image": "https://cdn.autoherald.co.kr/news/photo/202611/62155_120131_4245.jpeg",
     "summary": "기아가 영국 시장에서 전기 목적기반차량(PBV) 'PV5'의 섀시캡 모델 가격과 세부 사양을 공개하고 상용차 라인업 확대에 나섰다.(기아) [오토헤럴드 김훈기 기자] 기아가 영국…",
     "fetchedAt": "2026-11-11T04:55:28.494Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차그룹, \"고맙고 감사합니다\" 소방관 치료·재활 다큐 ‘리부트’ 공개",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62149",
-    "pubDate": "2026-11-10T09:42:00.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62149_120102_353.jpg",
-    "summary": "충북 음성군 국립소방병원 전경 (현대차그룹) [오토헤럴드 정호인 기자] 현대자동차그룹이 소방의 날을 맞아 국민의 생명과 안전을 지키는 소방관들의 헌신에 감사를 표하고 이들의 일상…",
-    "fetchedAt": "2026-11-10T07:01:51.525Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차그룹-삼성, 경쟁 대신 '원팀' 결속... 미래 모빌리티·피지컬 AI 선점",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62148",
-    "pubDate": "2026-11-10T09:11:03.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62148_120096_249.jpg",
-    "summary": "현대자동차그룹 주요 경영진들이 삼성이 9일 삼성전자 서천연수원에서 개최한 HMG Appreciation Day에 참석했다. (삼성전자) [오토헤럴드 정호인 기자] 대한민국 대표 산…",
-    "fetchedAt": "2026-11-10T07:01:51.525Z"
   }
 ]
