@@ -1,5 +1,32 @@
 [
   {
+    "source": "Auto Car (UK)",
+    "title": "More kit, better value: Kia Sportage still shines after five years",
+    "link": "https://www.autocar.co.uk/car-review/kia/sportage",
+    "pubDate": "2026-12-18T10:00:00.000Z",
+    "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/kia-sportage-eclipse-review-181.jpg?itok=qEB62uDa",
+    "summary": "Kia’s talismanic European-built SUV builds on the company's latest design direction Ever since the K…",
+    "fetchedAt": "2026-12-18T12:03:17.497Z"
+  },
+  {
+    "source": "Auto Car (UK)",
+    "title": "Hyundai previews Project N as bespoke GT customer race car",
+    "link": "https://www.autocar.co.uk/car-news/new-cars/hyundai-previews-project-n-bespoke-gt-customer-race-car",
+    "pubDate": "2026-12-18T08:43:20.000Z",
+    "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/image_hyundai_n_announces_new_purpose-built_race_car_for_entry_level_customer_gt_racing.jpg?itok=YY5D6L5b",
+    "summary": "Front-engined, rear-driven customer racer will feature \"near-production technologies\" Hyundai is wor…",
+    "fetchedAt": "2026-12-18T12:03:17.497Z"
+  },
+  {
+    "source": "Motor1",
+    "title": "Hyundai N Is Making A Rear-Wheel-Drive Race Car",
+    "link": "https://www.motor1.com/news/819288/hyundai-rwd-race-car-teaser/",
+    "pubDate": "2026-12-18T07:30:00.000Z",
+    "image": "https://cdn.motor1.com/images/mgl/ko8MVn/s3/hyundai-n-rear-wheel-drive-race-car-teaser.jpg",
+    "summary": "Hyundai N's new customer race car gets a front-engine, RWD layout, though a street-legal version rem…",
+    "fetchedAt": "2026-12-18T12:03:17.497Z"
+  },
+  {
     "source": "오토헤럴드",
     "title": "현대차 ‘더 뉴 싼타페’ 계약 개시... 가솔린 3856만원·하이브리드 4314만원부터",
     "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62584",
@@ -871,50 +898,5 @@
     "image": "https://cdn.autoherald.co.kr/news/photo/202611/62238_120342_198.jpg",
     "summary": "기아가 2027년 말까지 차세대 소형 전기차 개발을 완료하겠다는 계획을 밝혔다.(기아, EV2) [오토헤럴드 김훈기 기자] 기아가 2027년 말까지 차세대 소형 전기차 개발을 완료…",
     "fetchedAt": "2026-11-19T01:44:03.362Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차, 생소한 이름의 전기 SUV '네이라' 공개... 기아 카렌스 크기에 7인승",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62231",
-    "pubDate": "2026-11-18T14:30:00.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62231_120329_3843.jpg",
-    "summary": "현대차 네이라. (현대자동차 인도네시아) [오토헤럴드 김흥식 기자] 현대차가 3열 7인승 전기 SUV '네이라(NEIRA)'의 양산형 모델을 공개했다. 인도네시아 시장을 겨냥한 현…",
-    "fetchedAt": "2026-11-18T09:47:21.910Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "'하이브리드는 2028년형' 현대차, 신형 아반떼 미국 출시·가격 비공개",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62229",
-    "pubDate": "2026-11-18T11:42:55.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62229_120325_4048.png",
-    "summary": "18일 현대차는 오는 19일(현지시간) 미국 로스앤젤레스 컨벤션센터에서 열리는 '오토모빌리티 LA(AutoMobility LA)'를 통해 차세대 엘란트라를 공개할 예정이라고 밝혔다…",
-    "fetchedAt": "2026-11-18T09:47:21.910Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차 무뇨스 사장, 엔비디아 이적설에 '지금이 행복'... 웨이모 공급은 12월",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62228",
-    "pubDate": "2026-11-18T11:03:50.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62228_120316_245.jpeg",
-    "summary": "호세 무뇨스 현대차 사장. (오토헤럴드 DB) [오토헤럴드 김흥식 기자] 현대자동차가 이르면 다음 달인 12월부터 구글의 자율주행 자회사 웨이모(Waymo)에 로보택시용 차량을 본…",
-    "fetchedAt": "2026-11-18T09:47:21.910Z"
-  },
-  {
-    "source": "Car Watch (JP)",
-    "title": "Kia、物流と配送サービスのアスクルロジストにバッテリEVバン「PV5」を納車",
-    "link": "https://car.watch.impress.co.jp/docs/news/2157494.html",
-    "pubDate": "2026-11-18T06:47:25.000Z",
-    "image": null,
-    "summary": "Kia PBVジャパンは11月18日、物流および配送サービスを展開するASKUL LOGIST（アスクル ロジスト）に、バッテリEVバンの「PV5」を納車したと発表した。",
-    "fetchedAt": "2026-11-18T09:47:21.910Z"
-  },
-  {
-    "source": "Motor1",
-    "title": "Kia's Future Lineup Could Include A Hydrogen Minivan: Report",
-    "link": "https://www.motor1.com/news/815811/kia-hydrogen-carnival-ev7-suv/",
-    "pubDate": "2026-11-18T07:40:44.000Z",
-    "image": "https://cdn.motor1.com/images/mgl/2N0rb4/s3/2026-kia-carnival-exterior-driving-on-a-road.jpg",
-    "summary": "An internal Kia labor document maps out Korean production for Carnival, Sorento Hybrid, EV7, and Tas…",
-    "fetchedAt": "2026-11-18T09:47:21.910Z"
   }
 ]
