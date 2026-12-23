@@ -1,6 +1,24 @@
 [
   {
     "source": "오토헤럴드",
+    "title": "'EU서 기아 앞지른 BYD' 11월 판매 111% 증가, 중국차 영향력 확대",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62633",
+    "pubDate": "2026-12-23T16:57:20.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202612/62633_121230_5033.jpg",
+    "summary": "BYD가 유럽연합(EU)에서 월간 신차 판매 기준으로 기아를 앞질렀다.(오토헤럴드 DB) [오토헤럴드 김훈기 기자] 중국 전기차 업체 BYD가 유럽연합(EU)에서 월간 신차 판매…",
+    "fetchedAt": "2026-12-23T08:36:42.021Z"
+  },
+  {
+    "source": "오토헤럴드",
+    "title": "[모빌리티 인사이트] '로봇도 대량 생산 시대' 토요타·현대차가 선점하려는 시장",
+    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62621",
+    "pubDate": "2026-12-23T14:10:00.000Z",
+    "image": "https://cdn.autoherald.co.kr/news/photo/202612/62621_121206_4236.jpg",
+    "summary": "글로벌 완성차 업계가 전동화와 자율주행 기술을 중심으로 미래 성장동력을 확보해 온 가운데 인공지능(AI) 기반 로보틱스 사업에 속도를 높이고 있다.(현대차그룹) [오토헤럴드 김훈기…",
+    "fetchedAt": "2026-12-23T08:36:42.021Z"
+  },
+  {
+    "source": "오토헤럴드",
     "title": "'목적 기반, 압도적 상품 경쟁력' 기아 PV5, 글로벌 누적 판매 7만대 돌파",
     "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62626",
     "pubDate": "2026-12-23T10:05:23.000Z",
@@ -853,23 +871,5 @@
     "image": "https://images.cdn.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/kia-ev3-gt-001.jpg?itok=9gMLY1if",
     "summary": "Hot version of EV3 crossover is the cheapest route into a Kia GT performance model. But is it really…",
     "fetchedAt": "2026-11-23T14:04:11.174Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "글로벌 서킷 집어삼킨 ‘현대 N’... 현대차, TCR 월드투어 통산 6회 제패",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62265",
-    "pubDate": "2026-11-23T09:04:45.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62265_120406_5756.jpg",
-    "summary": "현대 N 스쿼드라 코르세 팀 소속 미켈 아즈코나 선수가 2026 TCR 월드투어 마카오 대회에서 드라이버 부문 종합 우승을 확정 짓고 기념 촬영을 하는 모습 (현대차) [오토헤럴드…",
-    "fetchedAt": "2026-11-23T02:17:41.908Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차 신형 픽업, 쉐보레 콜로라도·독자 플랫폼으로 각자 공략 '투트랙'",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62263",
-    "pubDate": "2026-11-23T08:46:03.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62263_120397_3814.png",
-    "summary": "현대차 컨셉트카 '볼더(Boulder)' 컨셉트 후면 렌더링. 픽업 트럭 시장 공략을 위해 GM과 협력해 북미 및 남미 전용 모델을 각각 개발하는 투 트랙 전략이 예상되고 있다.…",
-    "fetchedAt": "2026-11-23T02:17:41.908Z"
   }
 ]
