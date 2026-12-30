@@ -1,5 +1,14 @@
 [
   {
+    "source": "Auto Car (UK)",
+    "title": "Hyundai Tucson prototype driven: bigger, bolder and smarter",
+    "link": "https://www.autocar.co.uk/car-news/new-cars/hyundai-tucson-prototype-driven-bigger-bolder-and-smarter",
+    "pubDate": "2026-12-30T09:14:58.000Z",
+    "image": "https://www.autocar.co.uk/sites/autocar.co.uk/files/styles/car_review_image_190/public/images/car-reviews/first-drives/legacy/hyundai_tucson_proto_lead.jpg?itok=XjRdy3dX",
+    "summary": "New styling, more room and thorough revisions are likely to take the new SUV right to the top of the…",
+    "fetchedAt": "2026-12-30T13:44:29.870Z"
+  },
+  {
     "source": "Motor1",
     "title": "Kia's Compact SUV Could Already Be Getting A Major Overhaul",
     "link": "https://www.motor1.com/news/820284/kia-sportage-redesign-timing/",
@@ -727,23 +736,5 @@
     "image": "https://cdn.motor1.com/images/mgl/zx0R0q/s3/kia-ev3-motor1-s-best-value-2026.jpg",
     "summary": "With a starting price under $32,000 and excellent standard features, the EV3 proves affordability do…",
     "fetchedAt": "2026-11-30T20:52:14.311Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "현대차·기아, 모베드 양산 1호 인도 \"첫 임무, 방사성 폐기물 시설 안전관리\"",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62331",
-    "pubDate": "2026-11-30T10:07:50.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62331_120611_545.jpg",
-    "summary": "현대자동차·기아의 차세대 모바일 로봇 플랫폼 '모베드(MobED, Mobile Eccentric Droid)'가 산업 현장을 누비기 시작했다.(현대차기아) [오토헤럴드 김훈기 기자…",
-    "fetchedAt": "2026-11-30T06:31:26.531Z"
-  },
-  {
-    "source": "くるまのニュース",
-    "title": "トヨタ「ハイエース」級「“2階建て”バン」実車公開！ 全長4.7mボディに広々「4人就寝」スペース＆“低床フロア”で車中泊が快適すぎる！ ホワイトハウス「Kia PV5」キャンパーコンセプトに大注目！",
-    "link": "https://kuruma-news.jp/post/1147918",
-    "pubDate": "2026-11-30T04:10:00.000Z",
-    "image": "https://kuruma-news.jp/wp-content/uploads/2027/11/20261127_Kia-PV5_Cargo_WhiteHouseCamper_001.jpg?v=1795766717",
-    "summary": "ホワイトハウスキャンパーは、2026年11月14日・15日に開催された「FIELDSTYLE EXPO 2026」で、韓国Kia（キア）の最新商用EV「PV5 カーゴ」をベースにしたキャンピングカーを…",
-    "fetchedAt": "2026-11-30T06:31:26.531Z"
   }
 ]
