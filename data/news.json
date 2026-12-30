@@ -1,5 +1,23 @@
 [
   {
+    "source": "Carscoops",
+    "title": "Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz",
+    "link": "https://www.carscoops.com/2360059/kia-sportage-kona-report/",
+    "pubDate": "2026-12-30T16:34:10.000Z",
+    "image": "https://www.carscoops.com/img/gallery/next-gen-kia-sportage-and-hyundai-kona-lead-a-massive-2027-product-blitz/l-intro-1798648026.jpg",
+    "summary": "Hyundai Motor Group, consisting of Hyundai, Genesis, and Kia, are heading into 2027 with big product…",
+    "fetchedAt": "2026-12-30T23:48:22.990Z"
+  },
+  {
+    "source": "Carscoops",
+    "title": "Kia Debuting Body-Swap Vehicle Tech And New Logistics Robotics At CES 2027",
+    "link": "https://www.carscoops.com/2357661/kia-ces-2027-pbv-concepts-easy-swap-bodies/",
+    "pubDate": "2026-12-30T14:03:21.000Z",
+    "image": "https://www.carscoops.com/img/gallery/kia-debuting-body-swap-vehicle-tech-and-new-logistics-robotics-at-ces-2027/l-intro-1797960879.jpg",
+    "summary": "From swappable vehicle bodies to humanoid warehouse helpers, see how Kia plans to turn commercial va…",
+    "fetchedAt": "2026-12-30T23:48:22.990Z"
+  },
+  {
     "source": "Auto Car (UK)",
     "title": "Hyundai Tucson prototype driven: bigger, bolder and smarter",
     "link": "https://www.autocar.co.uk/car-news/new-cars/hyundai-tucson-prototype-driven-bigger-bolder-and-smarter",
@@ -718,23 +736,5 @@
     "image": "https://cdn.autoherald.co.kr/news/photo/202612/62342_120638_5517.jpeg",
     "summary": "기아가 'EV5'의 부분변경 모델 출시를 준비 중인 가운데 최근 국내 도로에서 위장막을 제거한 GT라인 프로토타입이 포착됐다.(기아) [오토헤럴드 김훈기 기자] 기아가 준중형 전기…",
     "fetchedAt": "2026-12-01T10:25:34.278Z"
-  },
-  {
-    "source": "오토헤럴드",
-    "title": "\"카니발부터 투싼·스포티지까지\" 현대차그룹 주요 5개 차종서 유사 결함 잇따라",
-    "link": "http://www.autoherald.co.kr/news/articleView.html?idxno=62338",
-    "pubDate": "2026-11-30T15:32:44.000Z",
-    "image": "https://cdn.autoherald.co.kr/news/photo/202611/62338_120628_2845.jpeg",
-    "summary": "30일 국토교통부 자동차리콜센터에 따르면 현대차와 기아는 각각 투싼(NX4)과 스포티지(NQ5) 일부 차량에서 저압연료라인 어셈블리 설계 불량이 확인됨에 따라 이날부터 자발적 시정…",
-    "fetchedAt": "2026-11-30T20:52:14.311Z"
-  },
-  {
-    "source": "Motor1",
-    "title": "Kia EV3: Motor1's Best Value Of 2026",
-    "link": "https://www.motor1.com/news/817085/motor1-best-value-2026-kia-ev3/",
-    "pubDate": "2026-11-30T17:00:00.000Z",
-    "image": "https://cdn.motor1.com/images/mgl/zx0R0q/s3/kia-ev3-motor1-s-best-value-2026.jpg",
-    "summary": "With a starting price under $32,000 and excellent standard features, the EV3 proves affordability do…",
-    "fetchedAt": "2026-11-30T20:52:14.311Z"
   }
 ]
